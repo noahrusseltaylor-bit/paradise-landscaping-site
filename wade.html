@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paradise Property Maintenance. Commercial repairs and site care</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#133527;--ink:#0B1F17;--pine:#236B4C;--leaf:#5FC48B;--line:rgba(255,255,255,.16);--soft:rgba(255,255,255,.78)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--ink);color:#fff;font:400 17px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Archivo,sans-serif;margin:0}
+h1{font-weight:900;font-size:clamp(40px,7.2vw,84px);line-height:.98;letter-spacing:-.02em}
+h2{font-weight:800;font-size:clamp(30px,4.4vw,48px);line-height:1.05;letter-spacing:-.015em}
+h3{font-weight:700;font-size:21px;line-height:1.2}
+p{margin:0}
+.eyebrow{font:700 13px Archivo,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--leaf)}
+.lead{font-size:clamp(18px,2vw,21px);color:var(--soft);max-width:620px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;font:700 16px Archivo,sans-serif;letter-spacing:.02em;text-decoration:none;border:2px solid #fff;transition:.2s;cursor:pointer}
+.btn.solid{background:#fff;color:var(--ink)}
+.btn.solid:hover{background:var(--leaf);border-color:var(--leaf)}
+.btn.line{background:transparent;color:#fff}
+.btn.line:hover{background:#fff;color:var(--ink)}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+/* header */
+.top{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .25s,box-shadow .25s}
+.top.solid{background:rgba(11,31,23,.96);box-shadow:0 1px 0 var(--line);backdrop-filter:blur(8px)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{font:900 20px Archivo,sans-serif;letter-spacing:.04em;text-decoration:none;line-height:1}
+.brand small{display:block;font:600 10.5px Archivo,sans-serif;letter-spacing:.24em;color:var(--leaf);margin-top:5px}
+nav.menu{display:flex;align-items:center;gap:30px}
+nav.menu a{font:600 13px Archivo,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:rgba(255,255,255,.86);padding:8px 0;border-bottom:2px solid transparent}
+nav.menu a:hover,nav.menu a.on{color:#fff;border-color:var(--leaf)}
+nav.menu a.call{border:2px solid #fff;padding:10px 18px;color:#fff}
+nav.menu a.call:hover{background:#fff;color:var(--ink)}
+.burger{display:none;background:none;border:2px solid #fff;color:#fff;width:48px;height:48px;font-size:22px;cursor:pointer}
+/* hero */
+.hero{position:relative;min-height:min(100svh,940px);display:flex;align-items:flex-end;padding:140px 0 0;overflow:hidden}
+.hero .bg{position:absolute;inset:0;z-index:-2}
+.hero .bg img{object-position:62% 40%;animation:drift 22s ease-out forwards}
+@keyframes drift{from{transform:scale(1.12)}to{transform:scale(1)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(11,31,23,.94) 0%,rgba(11,31,23,.7) 40%,rgba(11,31,23,.08) 100%),linear-gradient(0deg,rgba(11,31,23,.9),transparent 45%)}
+.hero .copy{padding-bottom:56px;max-width:880px}
+.hero h1{margin:18px 0 24px}
+.hero h1 em{font-style:normal;color:var(--leaf)}
+.acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.trust{border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr)}
+.trust div{padding:22px 0 26px;border-right:1px solid var(--line);padding-left:24px}
+.trust div:first-child{padding-left:0}
+.trust div:last-child{border-right:0}
+.trust b{display:block;font:800 30px Archivo,sans-serif;line-height:1.1}
+.trust span{font-size:14px;color:var(--soft)}
+section{padding:96px 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:44px}
+.head h2{margin-top:12px;max-width:640px}
+.head p{max-width:400px;color:var(--soft)}
+/* services */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{position:relative;aspect-ratio:4/5;overflow:hidden;display:flex;align-items:flex-end;isolation:isolate}
+.card img{position:absolute;inset:0;z-index:-2;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(11,31,23,.96) 0%,rgba(11,31,23,.55) 42%,rgba(11,31,23,.05) 75%);transition:.4s}
+.card:hover img{transform:scale(1.07)}
+.card:hover::after{background:linear-gradient(0deg,rgba(19,53,39,.98) 0%,rgba(19,53,39,.8) 55%,rgba(19,53,39,.3) 100%)}
+.card .in{padding:26px}
+.card .no{font:800 13px Archivo,sans-serif;letter-spacing:.16em;color:var(--leaf)}
+.card h3{font-size:24px;margin:8px 0 8px}
+.card p{font-size:15.5px;color:var(--soft)}
+.card ul{list-style:none;margin:0;padding:0;max-height:0;opacity:0;overflow:hidden;transition:.45s;font-size:14.5px}
+.card:hover ul,.card:focus-within ul{max-height:140px;opacity:1;margin-top:14px}
+.card li{padding:7px 0;border-top:1px solid var(--line)}
+/* walk through */
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}
+.band{background:var(--deep);border-block:1px solid var(--line)}
+.photo{position:relative;aspect-ratio:5/6}
+.photo .small{position:absolute;right:-28px;bottom:-28px;width:46%;aspect-ratio:1;border:8px solid var(--deep);box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.checks{list-style:none;padding:0;margin:30px 0 34px;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.checks li{padding:13px 0 13px 34px;border-bottom:1px solid var(--line);position:relative;font-weight:500}
+.checks li::before{content:"";position:absolute;left:2px;top:17px;width:16px;height:9px;border-left:3px solid var(--leaf);border-bottom:3px solid var(--leaf);transform:rotate(-45deg)}
+/* who */
+.who{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tile{position:relative;aspect-ratio:16/11;overflow:hidden;display:flex;align-items:flex-end;isolation:isolate}
+.tile img{position:absolute;inset:0;z-index:-2;transition:transform .7s}
+.tile:hover img{transform:scale(1.06)}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(11,31,23,.92),rgba(11,31,23,.15) 70%)}
+.tile div{padding:24px}
+.tile p{font-size:15px;color:var(--soft);margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chips span{border:1px solid var(--line);padding:9px 16px;font:600 13px Archivo,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line)}
+.step{padding:40px 34px;border-right:1px solid var(--line)}
+.step:last-child{border-right:0}
+.step .n{font:900 64px Archivo,sans-serif;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--leaf)}
+.step h3{margin:18px 0 8px}
+.step p{color:var(--soft)}
+/* plans */
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.plan{border:1px solid var(--line);padding:36px 30px;display:flex;flex-direction:column}
+.plan.best{background:#fff;color:var(--ink);border-color:#fff}
+.plan .tag{font:700 12px Archivo,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--leaf)}
+.plan.best .tag{color:var(--pine)}
+.plan h3{font-size:26px;margin:10px 0 10px}
+.plan p{color:var(--soft);font-size:15.5px}
+.plan.best p{color:#3c4a44}
+.plan ul{list-style:none;padding:0;margin:22px 0 28px;font-size:15.5px;flex:1}
+.plan li{padding:10px 0;border-top:1px solid var(--line)}
+.plan.best li{border-color:rgba(11,31,23,.14)}
+.plan .price{font:800 20px Archivo,sans-serif;margin-bottom:18px}
+.plan.best .btn{border-color:var(--ink);background:var(--ink);color:#fff}
+/* why */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
+.why div{padding:30px 26px 0 0}
+.why h3{margin-bottom:8px}
+.why p{color:var(--soft);font-size:15.5px}
+/* faq */
+.faq{max-width:820px}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:24px 44px 24px 0;font:700 19px Archivo,sans-serif;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:18px;font:500 30px Archivo,sans-serif;color:var(--leaf);transition:.25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 26px;color:var(--soft);max-width:680px}
+/* quote */
+.quote{position:relative;isolation:isolate}
+.quote .bg{position:absolute;inset:0;z-index:-2}
+.quote::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(11,31,23,.95),rgba(11,31,23,.8))}
+.quote .split{align-items:start}
+.offer{display:inline-block;border:2px solid var(--leaf);color:var(--leaf);font:800 14px Archivo,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:9px 16px;margin-bottom:20px}
+.bigcall{font:900 clamp(30px,4vw,44px) Archivo,sans-serif;text-decoration:none;display:inline-block;margin-top:26px}
+form{background:#fff;color:var(--ink);padding:34px}
+form h3{font-size:24px;margin-bottom:20px}
+label{display:block;font:600 13px Archivo,sans-serif;letter-spacing:.06em;text-transform:uppercase;margin:16px 0 6px}
+input,select,textarea{width:100%;font:400 16px Inter,sans-serif;padding:13px 14px;border:1.5px solid #b9c4be;background:#fff;color:var(--ink);border-radius:0}
+textarea{min-height:96px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn{width:100%;margin-top:22px;background:var(--ink);color:#fff;border-color:var(--ink)}
+form .note{font-size:13px;color:#52605a;margin-top:12px;text-align:center}
+footer{background:#07150F;padding:56px 0 110px;border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
+.fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer h4{font:700 13px Archivo,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin:0 0 14px}
+footer a{display:block;text-decoration:none;padding:5px 0}
+footer a:hover{color:#fff}
+.draft{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:rgba(255,255,255,.5)}
+.callbar{display:none}
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero .bg img{animation:none}html{scroll-behavior:auto}}
+@media (max-width:980px){
+.cards,.who,.plans{grid-template-columns:repeat(2,1fr)}
+.split{grid-template-columns:1fr;gap:56px}
+.why{grid-template-columns:1fr 1fr}
+.photo{aspect-ratio:4/3}.photo .small{right:16px;bottom:-24px;width:38%}
+.burger{display:block}
+nav.menu{position:fixed;inset:76px 0 auto 0;background:var(--ink);flex-direction:column;align-items:stretch;gap:0;padding:8px 24px 24px;border-bottom:1px solid var(--line);display:none}
+nav.menu.open{display:flex}
+nav.menu a{padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
+nav.menu a.call{margin-top:16px;text-align:center;border:2px solid #fff}
+}
+@media (max-width:640px){
+section{padding:68px 0}
+.cards,.who,.plans,.steps,.fcols,.checks,.two{grid-template-columns:1fr}
+.card{aspect-ratio:auto;min-height:340px}
+.card::after{background:linear-gradient(0deg,rgba(11,31,23,.96) 0%,rgba(11,31,23,.72) 48%,rgba(11,31,23,.12) 100%)}
+.eyebrow{letter-spacing:.12em;font-size:12px}
+.card ul{max-height:none;opacity:1;margin-top:12px}
+.trust{grid-template-columns:1fr 1fr}
+.trust div{padding-left:16px}.trust div:nth-child(odd){padding-left:0}
+.trust div:nth-child(2){border-right:0}
+.trust div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+.trust b{font-size:24px}
+.step{border-right:0;border-bottom:1px solid var(--line);padding:30px 24px}
+.step:last-child{border-bottom:0}
+.why{grid-template-columns:1fr}
+.hero .copy{padding-bottom:36px}
+.acts .btn{flex:1 1 100%}
+form{padding:24px}
+.callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;inset:auto 0 0 0;z-index:60;box-shadow:0 -6px 24px rgba(0,0,0,.4)}
+.callbar a{min-height:58px;display:flex;align-items:center;justify-content:center;font:800 15px Archivo,sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
+.callbar a:first-child{background:#fff;color:var(--ink)}
+.callbar a:last-child{background:var(--leaf);color:var(--ink)}
+}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+<div class="wrap bar">
+<a class="brand" href="#home">PARADISE<small>PROPERTY MAINTENANCE</small></a>
+<button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
+<nav class="menu" id="menu" aria-label="Main">
+<a href="#services">Services</a>
+<a href="#walk">Walk through</a>
+<a href="#who">Who we serve</a>
+<a href="#how">How it works</a>
+<a href="#plans">Plans</a>
+<a href="#faq">Questions</a>
+<a class="call" href="#quote">Get a quote</a>
+</nav>
+</div>
+</header>
+<main id="home">
+<div class="hero">
+<div class="bg"><img src="https://images.pexels.com/photos/35635223/pexels-photo-35635223.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="A welder at work, sparks flying inside a commercial building"></div>
+<div class="wrap" style="width:100%">
+<div class="copy">
+<div class="eyebrow">Commercial repairs and site care. Davis and Salt Lake County</div>
+<h1>The small repairs<br><em>nobody else wants.</em></h1>
+<p class="lead">A dented cart corral. A door that will not close. A patch of drywall, a dead light, a dripping faucet. One call, one crew, handled.</p>
+<div class="acts">
+<a class="btn solid" href="#quote">Get a quote</a>
+<a class="btn line" href="#services">See what we fix</a>
+</div>
+</div>
+<div class="trust">
+<div><b>20+ years</b><span>in landscaping and contracting</span></div>
+<div><b>9 trades</b><span>covered by one crew</span></div>
+<div><b>1 call</b><span>instead of five vendors</span></div>
+<div><b>Small jobs</b><span>are the jobs we want</span></div>
+</div>
+</div>
+</div>
+<section id="services">
+<div class="wrap">
+<div class="head rv">
+<div><div class="eyebrow">What we fix</div><h2>Every little thing on your punch list.</h2></div>
+<p>If it is broken, loose, dented, scuffed or burned out, it is probably on this list.</p>
+</div>
+<div class="cards">
+<article class="card rv" tabindex="0"><img src="https://images.pexels.com/photos/1432112/pexels-photo-1432112.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Welder working on steel with sparks" loading="lazy"><div class="in"><div class="no">01</div><h3>Welding and metal</h3><p>On site welding, railings, metal siding and structural repairs.</p><ul><li>Railings and bollards</li><li>Metal siding and panels</li><li>Structural steel repair</li></ul></div></article>
+<article class="card rv" tabindex="0"><img src="https://images.pexels.com/photos/35556518/pexels-photo-35556518.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Row of shopping carts outside a store" loading="lazy"><div class="in"><div class="no">02</div><h3>Cart corrals</h3><p>Someone backed into it. We straighten it, weld it or replace it.</p><ul><li>Bent rails and posts</li><li>Loose anchors</li><li>Signs and bumpers</li></ul></div></article>
+<article class="card rv" tabindex="0"><img src="https://images.pexels.com/photos/3615723/pexels-photo-3615723.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Hand repairing a door frame" loading="lazy"><div class="in"><div class="no">03</div><h3>Doors and hardware</h3><p>Door closers, drawer slides, hinges, handles and latches.</p><ul><li>Door closers</li><li>Drawer slides</li><li>Hinges and handles</li></ul></div></article>
+<article class="card rv" tabindex="0"><img src="https://images.pexels.com/photos/4981812/pexels-photo-4981812.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Worker finishing a white interior wall" loading="lazy"><div class="in"><div class="no">04</div><h3>Drywall</h3><p>Holes, dents and corner damage patched so you cannot find them.</p><ul><li>Hole and dent patches</li><li>Corner repair</li><li>Texture matching</li></ul></div></article>
+<article class="card rv" tabindex="0"><img src="https://images.pexels.com/photos/36153946/pexels-photo-36153946.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Worker in a hard hat painting an interior wall" loading="lazy"><div class="in"><div class="no">05</div><h3>Paint touch up</h3><p>Scuffs, marks and patched spots blended back in.</p><ul><li>Scuffs and marks</li><li>Trim and doors</li><li>After a patch</li></ul></div></article>
+<article class="card rv" tabindex="0"><img src="https://images.pexels.com/photos/7641361/pexels-photo-7641361.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Man replacing a light bulb in a ceiling fixture" loading="lazy"><div class="in"><div class="no">06</div><h3>Lighting</h3><p>Burned out bulbs and tired fixtures, inside and out.</p><ul><li>Bulb changes</li><li>Fixture swaps</li><li>Lot and sign lights</li></ul></div></article>
+<article class="card rv" tabindex="0"><img src="https://images.pexels.com/photos/7578999/pexels-photo-7578999.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Hand turning a chrome faucet at a sink" loading="lazy"><div class="in"><div class="no">07</div><h3>Faucets and fixtures</h3><p>Drips, leaks and worn out restroom and break room fixtures.</p><ul><li>Faucet replacement</li><li>Drips and leaks</li><li>Restroom hardware</li></ul></div></article>
+<article class="card rv" tabindex="0"><img src="https://images.pexels.com/photos/9301900/pexels-photo-9301900.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Conference room with a whiteboard" loading="lazy"><div class="in"><div class="no">08</div><h3>Office installs</h3><p>Whiteboards and wall mounted items, hung right on metal studs.</p><ul><li>Whiteboards</li><li>Shelves and screens</li><li>Signs and frames</li></ul></div></article>
+<article class="card rv" tabindex="0"><img src="https://images.pexels.com/photos/12776998/pexels-photo-12776998.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Sprinklers watering the lawn outside a building" loading="lazy"><div class="in"><div class="no">09</div><h3>Grounds</h3><p>Sprinkler repair, landscaping and seasonal cleanup.</p><ul><li>Sprinkler repair</li><li>Landscape upkeep</li><li>Seasonal cleanup</li></ul></div></article>
+</div>
+</div>
+</section>
+<section class="band" id="walk">
+<div class="wrap split">
+<div class="photo rv">
+<img src="https://images.pexels.com/photos/8293678/pexels-photo-8293678.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Inspector with a clipboard checking a doorway" loading="lazy">
+<div class="small"><img src="https://images.pexels.com/photos/8293680/pexels-photo-8293680.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Close up of a site checklist on a clipboard" loading="lazy"></div>
+</div>
+<div class="rv">
+<div class="eyebrow">The monthly walk through</div>
+<h2 style="margin:12px 0 20px">We find it before your customers do.</h2>
+<p class="lead">On a set schedule we walk your whole site with a checklist. Quick fixes get done on the spot. You get a short report on the rest.</p>
+<ul class="checks">
+<li>Every light, inside and out</li>
+<li>Every faucet and fixture</li>
+<li>Doors, closers and locks</li>
+<li>Walls, paint and trim</li>
+<li>Railings and cart corrals</li>
+<li>Sprinklers and grounds</li>
+</ul>
+<a class="btn solid" href="#quote">Book a first walk through</a>
+</div>
+</div>
+</section>
+<section id="who">
+<div class="wrap">
+<div class="head rv">
+<div><div class="eyebrow">Who we serve</div><h2>Built for busy sites with no time for small problems.</h2></div>
+<p>If you manage a building and keep a list of little things that never get done, we are your crew.</p>
+</div>
+<div class="who">
+<div class="tile rv"><img src="https://images.pexels.com/photos/3423860/pexels-photo-3423860.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Aisle inside a retail store" loading="lazy"><div><h3>Retail stores</h3><p>Cart corrals, doors, fixtures and lights.</p></div></div>
+<div class="tile rv"><img src="https://images.pexels.com/photos/33719777/pexels-photo-33719777.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Glass office building" loading="lazy"><div><h3>Office buildings</h3><p>Whiteboards, drywall, paint and hardware.</p></div></div>
+<div class="tile rv"><img src="https://images.pexels.com/photos/12955940/pexels-photo-12955940.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Modern commercial building exterior" loading="lazy"><div><h3>Property managers</h3><p>One crew across every site you look after.</p></div></div>
+</div>
+<div class="chips rv"><span>Restaurants</span><span>Medical offices</span><span>Warehouses</span><span>Banks</span><span>Churches</span><span>Schools</span><span>HOAs</span></div>
+</div>
+</section>
+<section class="band" id="how">
+<div class="wrap">
+<div class="head rv"><div><div class="eyebrow">How it works</div><h2>Three steps. No runaround.</h2></div></div>
+<div class="steps rv">
+<div class="step"><div class="n">01</div><h3>Tell us what is broken</h3><p>Call, text a photo or send the form. One job or a whole list.</p></div>
+<div class="step"><div class="n">02</div><h3>Get a clear price</h3><p>You see the number before any work starts.</p></div>
+<div class="step"><div class="n">03</div><h3>We fix it and follow up</h3><p>Work done, site left clean, and a check back to make sure it held.</p></div>
+</div>
+</div>
+</section>
+<section id="plans">
+<div class="wrap">
+<div class="head rv">
+<div><div class="eyebrow">Ways to work with us</div><h2>Call when it breaks, or never think about it again.</h2></div>
+</div>
+<div class="plans">
+<div class="plan rv"><div class="tag">On call</div><h3>One time repair</h3><p>Something broke. We come fix it.</p><ul><li>Any job on the list</li><li>Price before work starts</li><li>No contract</li></ul><div class="price">Quoted per job</div><a class="btn line" href="#quote">Request a repair</a></div>
+<div class="plan best rv"><div class="tag">Most popular</div><h3>Monthly walk through</h3><p>A set visit, a full checklist, small fixes done on the spot.</p><ul><li>Full site checklist</li><li>Quick fixes included</li><li>Short report each visit</li><li>First in line for repairs</li></ul><div class="price">Quoted per site</div><a class="btn" href="#quote">Book a first walk through</a></div>
+<div class="plan rv"><div class="tag">Several sites</div><h3>Multi site care</h3><p>One crew and one contact for every location you manage.</p><ul><li>One point of contact</li><li>Same checklist at every site</li><li>One simple report</li></ul><div class="price">Quoted per portfolio</div><a class="btn line" href="#quote">Talk to us</a></div>
+</div>
+<div class="why">
+<div class="rv"><h3>One number to call</h3><p>No hunting for a different trade for every little job.</p></div>
+<div class="rv"><h3>Small jobs welcome</h3><p>This is the work we want, not the work we squeeze in.</p></div>
+<div class="rv"><h3>Real welders</h3><p>Metal repairs most handyman crews have to turn down.</p></div>
+<div class="rv"><h3>Inside and outside</h3><p>From the break room faucet to the sprinklers out front.</p></div>
+</div>
+</div>
+</section>
+<section class="band" id="faq">
+<div class="wrap">
+<div class="head rv"><div><div class="eyebrow">Questions</div><h2>Good to know.</h2></div></div>
+<div class="faq rv">
+<details open><summary>Is my job too small?</summary><p>No. One door closer, one patch, one light. Small commercial repairs are the whole reason we exist.</p></details>
+<details><summary>What if it turns out to be a bigger job?</summary><p>We stop, show you what we found and give you a price. Nothing extra gets done without your yes.</p></details>
+<details><summary>How does the walk through work?</summary><p>We agree on a schedule and a checklist for your site. Each visit we go down the list, fix the quick things and send you a short report.</p></details>
+<details><summary>Can you look after more than one location?</summary><p>Yes. Same crew, same checklist and one contact for all of them.</p></details>
+</div>
+</div>
+</section>
+<section class="quote" id="quote">
+<div class="bg"><img src="https://images.pexels.com/photos/12955940/pexels-photo-12955940.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="" loading="lazy"></div>
+<div class="wrap split">
+<div class="rv">
+<div class="offer">Free first walk through</div>
+<h2>Send us your list. We will take it from there.</h2>
+<p class="lead" style="margin-top:18px">Tell us what is broken, or book a first walk through and we will build the list for you.</p>
+<a class="bigcall" href="tel:+18017700836">(801) 770 0836</a>
+<p style="color:var(--soft);margin-top:6px">Call, or text photos of the problem.</p>
+</div>
+<form class="rv" onsubmit="event.preventDefault();this.querySelector('.note').textContent='This is a preview. The form goes live with the site.'">
+<h3>Get a quote</h3>
+<div class="two">
+<div><label for="n">Name</label><input id="n" autocomplete="name"></div>
+<div><label for="c">Business</label><input id="c" autocomplete="organization"></div>
+</div>
+<div class="two">
+<div><label for="p">Phone</label><input id="p" type="tel" autocomplete="tel"></div>
+<div><label for="e">Email</label><input id="e" type="email" autocomplete="email"></div>
+</div>
+<label for="t">What do you need</label>
+<select id="t"><option>A repair</option><option>A monthly walk through</option><option>Care for several sites</option><option>Not sure yet</option></select>
+<label for="m">What is broken</label>
+<textarea id="m" placeholder="A dented cart corral, two door closers, a few lights out"></textarea>
+<button class="btn" type="submit">Send my list</button>
+<p class="note" aria-live="polite">We reply within one business day.</p>
+</form>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<div class="fcols">
+<div><a class="brand" href="#home" style="color:#fff">PARADISE<small>PROPERTY MAINTENANCE</small></a><p style="margin-top:16px;max-width:340px">Small commercial repairs and site care across Davis and Salt Lake County.</p></div>
+<div><h4>Services</h4><a href="#services">Welding and metal</a><a href="#services">Doors and hardware</a><a href="#services">Drywall and paint</a><a href="#services">Lights and faucets</a><a href="#services">Grounds</a></div>
+<div><h4>Contact</h4><a href="tel:+18017700836">(801) 770 0836</a><a href="#quote">Get a quote</a><a href="#walk">Monthly walk through</a></div>
+</div>
+<p class="draft">Draft for Wade and Caleb, not public. Still to confirm: the business name, the phone number, the service area, the free first walk through offer and plan prices. Photos are free stock stand ins until we have photos of your own jobs.</p>
+</div>
+</footer>
+<div class="callbar"><a href="tel:+18017700836">Call now</a><a href="#quote">Get a quote</a></div>
+<script>
+const top_=document.getElementById('top'),menu=document.getElementById('menu'),burger=document.querySelector('.burger');
+const onScroll=()=>top_.classList.toggle('solid',scrollY>40);onScroll();addEventListener('scroll',onScroll,{passive:true});
+burger.onclick=()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o);top_.classList.toggle('solid',o||scrollY>40)};
+menu.querySelectorAll('a').forEach(a=>a.onclick=()=>{menu.classList.remove('open');burger.setAttribute('aria-expanded',false)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
+const links=[...menu.querySelectorAll('a[href^="#"]:not(.call)')];
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[id]').forEach(s=>spy.observe(s));
+</script>
+</body>
+</html>
